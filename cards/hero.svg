@@ -117,13 +117,11 @@
     </g>
   </g>
 
-  <!-- 3. Two-Line Bio Description -->
   <g class="anim-3">
     <text class="bio" x="58" y="244">I build full-stack AI products, engineer agentic workflows,</text>
     <text class="bio" x="58" y="276">and solve algorithmic problems every day.</text>
   </g>
 
-  <!-- 4. Bottom Link with Properly Spaced Nudging Blue Arrow -->
   <g class="anim-4">
     <text class="link-text" x="58" y="314">LinkedIn</text>
     <g transform="translate(131, 315)">
