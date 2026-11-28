@@ -1,6 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 345" width="100%" height="100%" role="img" aria-label="Nancy - GitHub Profile Hero Card">
   <defs>
-    <!-- Animated blue shine gradient sweeping across the name -->
     <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#141413" />
       <stop offset="38%" stop-color="#141413" />
@@ -105,16 +104,13 @@
     }
   </style>
 
-  <!-- Warm Off-White Paper Card Background -->
   <rect class="card-bg" x="0" y="0" width="760" height="345" rx="20" />
 
-  <!-- 1. Top Status Kicker -->
   <g class="anim-1">
     <rect class="status-dot" x="58" y="52" width="10" height="10" rx="2.5" />
     <text class="kicker" x="80" y="61.5">FULL STACK DEVELOPER · AGENTIC AI</text>
   </g>
 
-  <!-- 2. Main Editorial Serif Name (with mid-word italic + sweeping blue shine) -->
   <g class="anim-2">
     <g transform="translate(58, 184) scale(0.88, 1.06)">
       <text class="serif-upright" x="0" y="0">Na<tspan class="serif-italic-span">nc</tspan>y</text>
