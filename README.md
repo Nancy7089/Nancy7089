@@ -3,5 +3,5 @@
     <img src="./cards/hero.svg" width="100%" alt="Nancy - Hero Card" />
   </a>
   <br />
-  <img src="./cards/pulsar-strata-dark.svg" width="100%" alt="Languages: C#, Dart, TypeScript, Python, JavaScript, Other" />
+  <img src="./cards/pulsar-strata-dark.svg" width="100%"  />
 </p>
