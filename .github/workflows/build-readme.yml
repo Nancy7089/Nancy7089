@@ -1,0 +1,29 @@
+name: Build README
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "sections/**"
+      - "scripts/build.js"
+  workflow_dispatch:
+
+jobs:
+  build:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Merge sections into README.md
+        run: node scripts/build.js
+
+      - name: Commit README if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet || (git commit -m "chore: rebuild README from sections" && git push)
