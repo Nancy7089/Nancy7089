@@ -22,7 +22,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           # Fallback: dist/snake.svg?palette=github-dark
           outputs: |
-            dist/snake.svg?color_snake=#6A1229&color_dots=#ebedf0,#e5d0d4,#c78a96,#9b4d5e,#6a1229
+            dist/snake.svg?color_snake=#7F011F&color_dots=#ebedf0,#e5d0d4,#c78a96,#9b4d5e,#7f011f
             dist/snake-dark.svg?palette=github-dark&color_snake=#f3c6cf&color_dots=#161b22,#3b1520,#6b1d33,#9e2447,#d43f6a
 
       - name: tighten snake svg viewBox

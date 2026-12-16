@@ -13,11 +13,11 @@
 @media (prefers-reduced-motion: reduce){*{animation:none !important}}
 </style>
 <g class="card">
-<rect x="1" y="1" width="418" height="208" rx="22" fill="#DCE1E5" stroke="#C9D1D9"/>
+<rect x="1" y="1" width="418" height="208" rx="22" fill="#F8F4EC" stroke="#C9D1D9"/>
 <text class="t" x="28" y="48">InfraSight</text>
-<circle class="dot" cx="392" cy="40" r="5" fill="#6A1229"/>
+<circle class="dot" cx="392" cy="40" r="5" fill="#7F011F"/>
 <text class="m" x="28" y="70">Python · PostgreSQL</text>
 <text class="d" x="28" y="108">Real-time infrastructure telemetry dashboard</text><text class="d" x="28" y="130">tracking 5xx server errors, latency spikes, and</text><text class="d" x="28" y="152">endpoint SLA compliance.</text>
-<g class="pulse"><rect x="28" y="164" width="72" height="32" rx="16" fill="#6A1229"/>
+<g class="pulse"><rect x="28" y="164" width="72" height="32" rx="16" fill="#7F011F"/>
 <text class="bt" x="64" y="184" text-anchor="middle">CODE</text></g>
 </g></svg>

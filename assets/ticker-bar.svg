@@ -6,7 +6,7 @@
 @media (prefers-reduced-motion: reduce){*{animation:none !important}}
 </style>
 <clipPath id="pill"><rect width="900" height="64" rx="32"/></clipPath>
-<rect width="900" height="64" rx="32" fill="#6A1229"/>
+<rect width="900" height="64" rx="32" fill="#7F011F"/>
 <g clip-path="url(#pill)"><g class="m">
 <text class="t" x="0" y="40" textLength="1512" lengthAdjust="spacing" xml:space="preserve">PYTHON  •  JAVASCRIPT  •  REACT  •  NODE.JS  •  POSTGRESQL  •  LANGCHAIN  •  AGENTIC AI  •  RAG  •  C++  •  </text>
 <text class="t" x="1512" y="40" textLength="1512" lengthAdjust="spacing" xml:space="preserve">PYTHON  •  JAVASCRIPT  •  REACT  •  NODE.JS  •  POSTGRESQL  •  LANGCHAIN  •  AGENTIC AI  •  RAG  •  C++  •  </text>

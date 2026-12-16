@@ -70,10 +70,10 @@
   <tr>
     <td width="210"><b>AI, Cloud &amp; Integrations</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Agentic%20AI-6A1229?style=flat" alt="Agentic AI" />
-      <img src="https://img.shields.io/badge/RAG-6A1229?style=flat" alt="RAG" />
-      <img src="https://img.shields.io/badge/Multi--Agent%20Workflows-6A1229?style=flat" alt="Multi-Agent Workflows" />
-      <img src="https://img.shields.io/badge/LLM%20Integration-6A1229?style=flat" alt="LLM Integration" />
+      <img src="https://img.shields.io/badge/Agentic%20AI-7F011F?style=flat" alt="Agentic AI" />
+      <img src="https://img.shields.io/badge/RAG-7F011F?style=flat" alt="RAG" />
+      <img src="https://img.shields.io/badge/Multi--Agent%20Workflows-7F011F?style=flat" alt="Multi-Agent Workflows" />
+      <img src="https://img.shields.io/badge/LLM%20Integration-7F011F?style=flat" alt="LLM Integration" />
       <img src="https://img.shields.io/badge/Google%20Gemini%20API-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Google Gemini API" />
       <img src="https://img.shields.io/badge/OpenRouter%20API-1E1B4B?style=flat&logo=openrouter&logoColor=white" alt="OpenRouter API" />
       <img src="https://img.shields.io/badge/Firebase%20Auth-DD2C00?style=flat&logo=firebase&logoColor=white" alt="Firebase Auth" />
