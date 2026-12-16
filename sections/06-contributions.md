@@ -1,5 +1,4 @@
 ## Contributions
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nancy7089/Nancy7089/snake-output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nancy7089/Nancy7089/snake-output/snake.svg" />

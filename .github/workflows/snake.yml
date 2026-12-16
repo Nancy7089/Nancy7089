@@ -23,7 +23,24 @@ jobs:
           # Fallback: dist/snake.svg?palette=github-dark
           outputs: |
             dist/snake.svg?color_snake=#6A1229&color_dots=#ebedf0,#e5d0d4,#c78a96,#9b4d5e,#6a1229
-            dist/snake-dark.svg?palette=github-dark&color_snake=#c78a96
+            dist/snake-dark.svg?palette=github-dark&color_snake=#f3c6cf&color_dots=#161b22,#3b1520,#6b1d33,#9e2447,#d43f6a
+
+      - name: tighten snake svg viewBox
+        run: |
+          node -e '
+            const fs = require("fs");
+            for (const f of ["dist/snake.svg", "dist/snake-dark.svg"]) {
+              let svg = fs.readFileSync(f, "utf8");
+              svg = svg.replace(
+                /viewBox="(-?\d+)\s+(-?\d+)\s+(\d+)\s+(\d+)"\s+width="\d+"\s+height="\d+"/,
+                (_, x, y, w, h) => {
+                  const nx = +x + 12, ny = +y + 15, nw = +w - 24, nh = +h - 17;
+                  return `viewBox="${nx} ${ny} ${nw} ${nh}" width="${nw}" height="${nh}"`;
+                }
+              );
+              fs.writeFileSync(f, svg);
+            }
+          '
 
       - name: push snake.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
