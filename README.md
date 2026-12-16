@@ -1,25 +1,69 @@
-<p align="center">
-  <img src="assets/hero-card.svg" alt="Hello, I'm Nancy - Pune, India" width="100%" />
-</p>
+<table>
+  <tr>
+    <td valign="middle">
+      <sub>HELLO, I'M</sub>
+      <h1>Nancy</h1>
+      <p>Pune, India · <a href="https://github.com/Nancy7089">@Nancy7089</a></p>
+      <p>
+        <a href="mailto:nancy.ait.3025@gmail.com"><img src="https://img.shields.io/badge/Gmail-6A1229?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+        <a href="https://www.linkedin.com/in/nancy-713110289/"><img src="https://img.shields.io/badge/LinkedIn-6A1229?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+        <a href="https://codeforces.com/profile/Nancy3025"><img src="https://img.shields.io/badge/Codeforces-6A1229?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+        <a href="https://leetcode.com/u/Nancy3205/"><img src="https://img.shields.io/badge/LeetCode-6A1229?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+      </p>
+    </td>
+    <td width="220" align="center" valign="middle">
+      <img src="https://github.com/Nancy7089.png?size=300" width="180" alt="Nancy" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="assets/ticker-bar.svg" alt="Python, JavaScript, React, Node.js, PostgreSQL, LangChain, Agentic AI, RAG, C++" width="100%" />
+  <code>Python</code> · <code>JavaScript</code> · <code>React</code> · <code>Node.js</code> · <code>PostgreSQL</code> · <code>LangChain</code> · <code>Agentic AI</code> · <code>RAG</code> · <code>C++</code>
 </p>
 
-<p align="center">
-  <img src="assets/about-card.svg" alt="About Nancy" width="100%" />
-</p>
+## About Me
+
+```js
+const nancy = {
+  name:      "Nancy",
+  role:      "Full-Stack & Agentic AI Developer",
+  location:  "Pune, India",
+  currently: "Building Synthea and Workway",
+  focus:     ["Agentic AI", "RAG", "MERN & Next.js", "DSA (450+ solved)"],
+  mantra:    "Build smart systems, solve real problems",
+};
+```
 
 ## Featured Projects
 
 <table>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/Nancy7089/Synthea"><img src="assets/project-1.svg" alt="Synthea" width="100%" /></a></td>
-    <td width="50%" align="center"><a href="https://github.com/Nancy7089/HirePrep-AI"><img src="assets/project-2.svg" alt="HirePrep-AI" width="100%" /></a></td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Nancy7089/Synthea">Synthea</a></h3>
+      <p><sub><code>Python</code> · <code>LangChain</code></sub></p>
+      <p>Autonomous multi-agent AI research assistant that searches the live web, scrapes sources, writes, and critiques full reports.</p>
+      <a href="https://github.com/Nancy7089/Synthea"><img src="https://img.shields.io/badge/CODE-6A1229?style=flat-square&logo=github&logoColor=white" alt="Synthea Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Nancy7089/HirePrep-AI">HirePrep-AI</a></h3>
+      <p><sub><code>JavaScript</code> · <code>MERN Stack</code></sub></p>
+      <p>AI-powered mock interview platform featuring PDF resume parsing, real-time voice interaction, and automated performance reports.</p>
+      <a href="https://github.com/Nancy7089/HirePrep-AI"><img src="https://img.shields.io/badge/CODE-6A1229?style=flat-square&logo=github&logoColor=white" alt="HirePrep-AI Code" /></a>
+    </td>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/Nancy7089/InfraSight"><img src="assets/project-3.svg" alt="InfraSight" width="100%" /></a></td>
-    <td width="50%" align="center"><a href="https://github.com/Nancy7089/FulfillX"><img src="assets/project-4.svg" alt="FulfillX" width="100%" /></a></td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Nancy7089/InfraSight">InfraSight</a></h3>
+      <p><sub><code>Python</code> · <code>PostgreSQL</code></sub></p>
+      <p>Real-time infrastructure telemetry dashboard tracking 5xx server errors, latency spikes, and endpoint SLA compliance.</p>
+      <a href="https://github.com/Nancy7089/InfraSight"><img src="https://img.shields.io/badge/CODE-6A1229?style=flat-square&logo=github&logoColor=white" alt="InfraSight Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Nancy7089/FulfillX">FulfillX</a></h3>
+      <p><sub><code>C++17</code> · <code>SQLite3</code></sub></p>
+      <p>High-performance C++17 last-mile delivery routing engine built with Dijkstra’s algorithm, custom BSTs, and SQLite3 persistence.</p>
+      <a href="https://github.com/Nancy7089/FulfillX"><img src="https://img.shields.io/badge/CODE-6A1229?style=flat-square&logo=github&logoColor=white" alt="FulfillX Code" /></a>
+    </td>
   </tr>
 </table>
 

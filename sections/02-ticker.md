@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="assets/ticker-bar.svg" alt="Python, JavaScript, React, Node.js, PostgreSQL, LangChain, Agentic AI, RAG, C++" width="100%" />
+  <code>Python</code> · <code>JavaScript</code> · <code>React</code> · <code>Node.js</code> · <code>PostgreSQL</code> · <code>LangChain</code> · <code>Agentic AI</code> · <code>RAG</code> · <code>C++</code>
 </p>
