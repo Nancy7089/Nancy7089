@@ -2,7 +2,7 @@
 <style>
 .card{animation:in .7s ease-out both;animation-delay:0.3s}
 @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
-.t{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;font-size:24px;font-weight:700;fill:#1F2328}
+.t{font-family:'Playfair Display', Georgia, 'Times New Roman', serif;font-size:24px;font-weight:700;fill:#1F2328}
 .m{font-family:'JetBrains Mono', 'Fira Code', monospace;font-size:12px;fill:#57606A}
 .d{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;font-size:14px;font-weight:500;fill:#1F2328}
 .bt{font-family:'JetBrains Mono', 'Fira Code', monospace;font-size:12px;font-weight:700;letter-spacing:2px;fill:#F5F3EE}

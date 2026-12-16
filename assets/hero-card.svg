@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-label="Hello, I'm Nancy - Pune, India - @Nancy7089">
 <style>
-.sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif} .mono{font-family:'JetBrains Mono', 'Fira Code', monospace}
+.sans{font-family:'Playfair Display', Georgia, 'Times New Roman', serif} .mono{font-family:'JetBrains Mono', 'Fira Code', monospace}
 .up{animation:up .9s ease-out both} .d1{animation-delay:.15s} .d2{animation-delay:.3s} .d3{animation-delay:.45s}
 @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 .b{animation:breathe 4s ease-in-out infinite} .b1{animation-delay:.5s} .b2{animation-delay:1s} .b3{animation-delay:1.5s}
