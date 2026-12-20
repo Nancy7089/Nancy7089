@@ -1,7 +1,8 @@
+## About Me
+
 <table border="0" width="100%">
   <tr>
-    <td width="70%" valign="top" align="left">
-      <h2>About Me</h2>
+    <td width="70%" valign="middle" align="left">
       <pre><code>const nancy = {
   name: "Nancy",
   role: "Full-Stack &amp; Agentic AI Developer",
@@ -19,7 +20,7 @@
       </p>
     </td>
     <td width="30%" valign="middle" align="center">
-      <img src="Hero.gif" width="220" alt="Nancy" />
+      <img src="Hero.gif" width="235" alt="Nancy" />
     </td>
   </tr>
 </table>
