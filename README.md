@@ -1,8 +1,8 @@
 ## About Me
 
-<table border="0" width="100%">
+<table border="0">
   <tr>
-    <td width="70%" valign="middle" align="left">
+    <td width="720" valign="middle" align="left">
       <pre><code>const nancy = {
   name: "Nancy",
   role: "Full-Stack &amp; Agentic AI Developer",
@@ -19,8 +19,8 @@
         <a href="https://leetcode.com/u/Nancy3205/"><img src="https://img.shields.io/badge/LeetCode-6A1229?style=for-the-badge&logo=leetcode&logoColor=white" height="22" alt="LeetCode" /></a>
       </p>
     </td>
-    <td width="30%" valign="middle" align="center">
-      <img src="Hero.gif" width="235" alt="Nancy" />
+    <td width="280" valign="middle" align="center">
+      <img src="Hero.gif" width="100%" alt="Nancy" />
     </td>
   </tr>
 </table>
